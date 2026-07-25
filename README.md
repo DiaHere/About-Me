@@ -1,4 +1,4 @@
-# Hi, I'm Dia Dana 👋
+# I'm Dia Dana 👋
 
 🎓 Computer Science Major with minors in Data Science and Philosophy at Whitman College (Class of 2027)
 
