@@ -34,7 +34,3 @@ Machine Learning • Generative AI • MLOps • Data Engineering • AI Evaluat
 ### Connect
 
 [LinkedIn](https://www.linkedin.com/in/dia-dana) • [GitHub](https://github.com/DiaHere)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DiaHere&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DiaHere&layout=compact)
